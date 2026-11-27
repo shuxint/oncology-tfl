@@ -2,7 +2,9 @@
 
 An R Shiny portfolio application for interactive tables, figures, and listings using CDISC ADaM demonstration datasets. It uses Shiny and bslib for the interface, Plotly for charts, and DT for report tables and listings.
 
-![Study overview with the default cohort and progression-free survival endpoint](screenshots/study-overview.png)
+**Live demo:** [01a21a77-3ea9-b98e-a358-2d291b8a59dc.share.connect.posit.cloud](https://01a21a77-3ea9-b98e-a358-2d291b8a59dc.share.connect.posit.cloud/)
+
+[![Study overview with the default cohort and progression-free survival endpoint](screenshots/study-overview.png)](https://01a21a77-3ea9-b98e-a358-2d291b8a59dc.share.connect.posit.cloud/)
 
 ## Run
 
